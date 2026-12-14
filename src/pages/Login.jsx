@@ -35,7 +35,7 @@ export default function Login() {
       setEmail('admin@campus.edu')
       setPassword('admin123')
     } else {
-      setEmail('asha@campus.edu')
+      setEmail('sneha@campus.edu')
       setPassword('student123')
     }
     setError('')
@@ -139,7 +139,7 @@ export default function Login() {
                 <div>
                   <p className="text-sm font-bold">🎓 Student</p>
                   <p className="mt-0.5 text-xs text-indigo-100">
-                    asha@campus.edu · student123
+                    sneha@campus.edu · student123
                   </p>
                 </div>
                 <button

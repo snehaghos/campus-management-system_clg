@@ -147,7 +147,7 @@ export default function Register() {
                 value={form.fullName}
                 onChange={update('fullName')}
                 className="input"
-                placeholder="Asha Menon"
+                placeholder="sneha Menon"
                 autoComplete="name"
               />
               {errors.fullName && <p className="error-text">{errors.fullName}</p>}

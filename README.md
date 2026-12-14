@@ -23,7 +23,7 @@ npm run lint     # oxlint
 
 | Role    | Email              | Password     |
 | ------- | ------------------ | ------------ |
-| Student | `asha@campus.edu`  | `student123` |
+| Student | `sneha@campus.edu`  | `student123` |
 | Admin   | `admin@campus.edu` | `admin123`   |
 
 The login page has buttons that fill these details for you.

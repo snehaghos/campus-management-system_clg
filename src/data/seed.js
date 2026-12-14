@@ -155,8 +155,8 @@ export const seedRegistrations = [
   {
     id: 'reg-2001',
     eventId: 'evt-1002',
-    fullName: 'Asha Menon',
-    email: 'asha@campus.edu',
+    fullName: 'sneha Menon',
+    email: 'sneha@campus.edu',
     studentId: 'CS22-014',
     year: '3rd Year',
     department: 'Computer Science',
@@ -166,8 +166,8 @@ export const seedRegistrations = [
   {
     id: 'reg-2002',
     eventId: 'evt-1006',
-    fullName: 'Asha Menon',
-    email: 'asha@campus.edu',
+    fullName: 'sneha Menon',
+    email: 'sneha@campus.edu',
     studentId: 'CS22-014',
     year: '3rd Year',
     department: 'Computer Science',
@@ -200,9 +200,9 @@ export const seedRegistrations = [
 
 export const demoUsers = [
   {
-    email: 'asha@campus.edu',
+    email: 'sneha@campus.edu',
     password: 'student123',
-    name: 'Asha Menon',
+    name: 'sneha Menon',
     role: 'student',
     studentId: 'CS22-014',
     department: 'Computer Science',
